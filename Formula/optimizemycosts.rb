@@ -1,8 +1,8 @@
 class Optimizemycosts < Formula
   desc "Local CLI for evidence-backed AWS cost estimation on Terraform and Terragrunt"
   homepage "https://github.com/kaanthealien/optimizemycosts"
-  url "https://files.pythonhosted.org/packages/c1/9e/6418e03b6aaced3335c68b1b295ba7593e26fb93ef719a93d07e6881831b/optimizemycosts-1.0.0.tar.gz"
-  sha256 "077b99907256d967cde4982d0077c191b0e96f1c037fee967eb875e52e3c3052"
+  url "https://files.pythonhosted.org/packages/5a/6b/240e7bd93260470fc036aaa12ae05b6dd38d1f111041a7259ce7f71495de/optimizemycosts-1.0.1.tar.gz"
+  sha256 "f657e463b76ddf4ec53dec85bb53ada50d43fcf6986e66dd5091f642105eac2d"
   license "MIT"
 
   depends_on "python@3.13"
